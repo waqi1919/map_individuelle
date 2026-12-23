@@ -171,15 +171,6 @@
     "image": "https://yaqi.ch/wp-content/uploads/2025/07/Laurent-Berthet-vins-map.jpg"
   },
   {
-    "name": "Loris Valloton",
-    "title": "Personal et Functional trainer",
-    "address": "Rue de l'Industrie 49, 1030 Bussigny",
-    "url": "https://yaqi.ch/entrepreneur/loris-vallotton/",
-    "lat": 46.5493,
-    "lng": 6.5588,
-    "image": "https://yaqi.ch/wp-content/uploads/2025/07/Loris-Vallotton.jpg"
-  },
-  {
     "name": "NutriWellbeing",
     "title": "Nutrition",
     "address": "Route de la Corniche 5, 1066 Epallinges",
@@ -313,6 +304,24 @@
     "lat": 46.5209,
     "lng": 6.5000,
     "image": "https://yaqi.ch/wp-content/uploads/2026/12/Hofstetter-Automation-Sarl-fondateur.jpg"
+  },
+  {
+    "name": "Fox Physio Sàrl",
+    "title": "Physiothérapie et rééducation à Renens, Lausanne et Romanel-sur-Lausanne",
+    "address": "Avenue des Baumettes 3, 1020 Renens",
+    "url": "https://yaqi.ch/entrepreneur/fox-physio-sarl/",
+    "lat": 46.5458,
+    "lng": 6.5847,
+    "image": "https://yaqi.ch/wp-content/uploads/2026/12/Foxphysio-logo-800x600-1.jpg"
+  },
+  {
+    "name": "Fox Physio Sàrl",
+    "title": "Physiothérapie et rééducation à Renens, Lausanne et Romanel-sur-Lausanne",
+    "address": "1003 Lausanne",
+    "url": "https://yaqi.ch/entrepreneur/fox-physio-sarl/",
+    "lat": 46.5178,
+    "lng": 6.6295,
+    "image": "https://yaqi.ch/wp-content/uploads/2026/12/Foxphysio-logo-800x600-1.jpg"
   }
   
 ]
